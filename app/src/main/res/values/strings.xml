@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Manual tail calculator</string>
+
+    <string name="rewarded_adUnit">ca-app-pub-1380345348193450/7483428680</string>
+    <string name="interstitial_adUnit">ca-app-pub-1380345348193450/6427166188</string>
+    <string name="rewardInterstitial_adUnit">ca-app-pub-1380345348193450/1170985988</string>
+
+</resources>

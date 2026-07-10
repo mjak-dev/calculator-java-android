@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/kayboard_activity"
+    android:layout_gravity="bottom">
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:weightSum="4">-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="C"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="clearAllClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="(  )"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="parantezClick"-->
+<!--            android:layout_weight="1"/>-->
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="%"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="darsadClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Del"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="deleteClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:weightSum="4">-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="|x|"-->
+<!--            android:textSize="20dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:layout_weight="1"/>-->
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="^"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:onClick="powerClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="!"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:onClick="factoryellClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="/"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="divClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:weightSum="4">-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_7"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="7"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_8"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="8"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_9"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="9"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="*"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="mulClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:weightSum="4">-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_4"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="4"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_5"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="5"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_6"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="6"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="-"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="minessClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:weightSum="4">-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_1"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="1"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_2"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="2"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/type_3"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="3"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="+"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="plusClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:weightSum="4">-->
+
+
+<!--        <Button-->
+<!--            android:id="@+id/posetive_negative"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="+/-"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:layout_weight="1"/>-->
+
+
+<!--        <Button-->
+<!--            android:id="@+id/type_0"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="0"-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/gray"-->
+<!--            android:layout_weight="1"/>-->
+
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="."-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:onClick="momayezClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--        <Button-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="="-->
+<!--            android:textSize="30dp"-->
+<!--            android:background="@color/green"-->
+<!--            android:onClick="answerClick"-->
+<!--            android:layout_weight="1"/>-->
+
+<!--    </LinearLayout>-->
+
+</LinearLayout>
